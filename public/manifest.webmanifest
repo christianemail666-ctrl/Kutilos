@@ -1,0 +1,13 @@
+{
+  "name": "KutilOS — All-in-One pro řemeslníky",
+  "short_name": "KutilOS",
+  "description": "Zakázky, kalkulace, CRM, katalog i fakturace pro řemeslníky a OSVČ v jedné aplikaci.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "lang": "cs",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

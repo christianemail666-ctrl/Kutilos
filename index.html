@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="cs" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#020617" />
+    <meta name="description" content="All-in-One operační systém pro řemeslníky a OSVČ — zakázky, kalkulace, CRM, katalog i fakturace." />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>KutilOS — All-in-One pro řemeslníky a OSVČ</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      try {
+        if (localStorage.getItem('theme') === 'light') document.documentElement.classList.remove('dark');
+      } catch (e) {}
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

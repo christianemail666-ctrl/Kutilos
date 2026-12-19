@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tisk / Export do PDF — čistý dokument s českou diakritikou */
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+  html, body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  nav, header, aside {
+    display: none !important;
+  }
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
